@@ -1,0 +1,15 @@
+{
+  "nazwa": "sr-klient-bota",
+  "opis": "Silva Rerum: publiczne sumy SHA-256 programu klienta bota. Pakiet pobierasz ze strony SR; sumę sprawdzasz tutaj (ADR-SR-033 D-4).",
+  "wersje": [
+    {
+      "wersja": "1.0.0",
+      "algorytm": "SHA-256",
+      "suma": "9f914093303a278cd3eae86fab434bb873a95546a99a302dae89578026c7d7fd",
+      "rozmiar_bajtow": 112640,
+      "url": "https://silvarerum.app/klient-bota/1.0.0/sr-klient-bota-1.0.0.tar",
+      "zrodlo_commit_sr": "4fc7987dd13a2b7322df2015dbe0f9f624cd9898",
+      "data": "2026-11-10"
+    }
+  ]
+}
