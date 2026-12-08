@@ -19,6 +19,15 @@
       "url": "https://silvarerum.app/klient-bota/1.1.0/sr-klient-bota-1.1.0.tar",
       "zrodlo_commit_sr": "b09704f24700bd82c17588a76c40e5438914561a",
       "data": "2026-11-11"
+    },
+    {
+      "wersja": "1.2.0",
+      "algorytm": "SHA-256",
+      "suma": "d475f76b4d494a9738243b31f9a78e362606a9075efe81790e670133ac2e21c6",
+      "rozmiar_bajtow": 163840,
+      "url": "https://silvarerum.app/klient-bota/1.2.0/sr-klient-bota-1.2.0.tar",
+      "zrodlo_commit_sr": "26de4ed3605576d41fb55c8608bb1c51eefe37ba",
+      "data": "2026-12-08"
     }
   ]
 }
